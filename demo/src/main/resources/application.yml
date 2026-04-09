@@ -1,0 +1,9 @@
+server:
+    port: 1200
+
+app:
+    s3:
+        bucket: demo-presonal
+        region: ap-south-2
+
+
